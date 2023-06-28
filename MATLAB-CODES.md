@@ -39,28 +39,50 @@
 
 **Basic Arithmetic Operations:**
 
-- Addition: +
+- [operation] Addition: +
 
-- Subtraction: -
+- [operation] Subtraction: -
 
-- Multiplication: *
+- [operation] Multiplication: *
 
-- Division: /
+- [operation] Division: /
 
-- Exponentiation: ^ or **
+- [operation] Exponentiation: ^ or **
 
-- Element-wise operations: You can add a dot (.) before the operator to perform element-wise operations on arrays. For example, A .* B performs element-wise multiplication between arrays A and B.
+- [operation] Element-wise operations: You can add a dot (.) before the operator to perform element-wise operations on arrays. For example, A .* B performs element-wise multiplication between arrays A and B.
 
 **Matrix Operations:**
 
-- Matrix multiplication: *
+- [operation] Matrix multiplication: *
 
-- Element-wise matrix operations: Same as element-wise operations for arrays.
+- [operation] Element-wise matrix operations: Same as element-wise operations for arrays.
 
-- Transpose: Use the ' operator or the transpose() function.
+- [operation] Transpose: Use the ' operator or the transpose() function.
 
-- Inverse: Use the inv() function.
+- [operation] Inverse: Use the inv() function.
 
-- Determinant: Use the det() function.
+- [operation] Determinant: Use the det() function.
+
+**Math functions and parameters**
+
+- [math parameter] pi , not Pi or PI
+
+- [math function] usally sin(2*pi*sampling_number*n) /note/ sampling_number determined sampling frequency.
+
+- [math function] exponential function  , e = integer.^n by n is sequence of integer 
+
+- [math function] expo(number) , we can write in this form too
+
+- [math function] complex number = a + bj which a = real number and b = imagin number 
+
+- [math function] there four things that we can show about complex number , if x=expo(number)
+
+- 1.) real(x)
+
+- 2.) imag(x)
+
+- 3.) abs(x)
+
+- 4.) angle(x)
 
 
