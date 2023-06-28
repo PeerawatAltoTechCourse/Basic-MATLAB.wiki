@@ -29,15 +29,38 @@
 
 - when you use stem and axis together
 
-
-
 - [plot] subplot(m,n,p) 
 
 - you can create sub-graphs on one time display , maybe just for comparing 
 
 - note that we use it constructly in term of matrix , so we use rows number(m) , cols number(n) , position(p) as parameter of subplot(m,n,p)
 
+- [operation]
 
+**Basic Arithmetic Operations:**
 
+- Addition: +
+
+- Subtraction: -
+
+- Multiplication: *
+
+- Division: /
+
+- Exponentiation: ^ or **
+
+- Element-wise operations: You can add a dot (.) before the operator to perform element-wise operations on arrays. For example, A .* B performs element-wise multiplication between arrays A and B.
+
+**Matrix Operations:**
+
+- Matrix multiplication: *
+
+- Element-wise matrix operations: Same as element-wise operations for arrays.
+
+- Transpose: Use the ' operator or the transpose() function.
+
+- Inverse: Use the inv() function.
+
+- Determinant: Use the det() function.
 
 
