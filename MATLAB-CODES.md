@@ -6,6 +6,7 @@
 
 - We run the written code on Command Windows 
 
+
 - [command windows] clear : to clear the created parameters that running to run other parameter instead 
 
 - [command windows] clc : to close all the code that run on Command Windows
@@ -17,3 +18,26 @@
 - [plot] y_axis = [integers ] /required/ when you plot x-axis must relate collectly in y-axis
 
 - /ex/ impulse = [zeros(start1,stop1) 1 zeros(start2,stop2)]  
+
+- [plot] stem(X,Y,'filled',LineSpec,options)
+
+- [plot] axis(limits) 
+
+<img width="683" alt="axis" src="https://github.com/PeerawatAltoTechCourse/Basic-IoT-Learning/assets/132571902/0bfaedcc-e51e-40ff-9e56-608d6047c305">
+
+- axis([min_x max_x min_y max_y]) 
+
+- when you use stem and axis together
+
+
+
+- [plot] subplot(m,n,p) 
+
+- you can create sub-graphs on one time display , maybe just for comparing 
+
+- note that we use it constructly in term of matrix , so we use rows number(m) , cols number(n) , position(p) as parameter of subplot(m,n,p)
+
+
+
+
+
