@@ -85,4 +85,28 @@
 
 - 4.) angle(x)
 
+**random**
+
+1.rand  , to random only positive numbers
+
+rand(3) means 3 x 3 (3 rows 3 cols) of positive numbers
+
+rand(2 , 3) means 2 x 3 (2 rows 3 cols) of positive numbers
+
+
+2.randn , to random real numbers (positive and negative)
+
+randn(1 , 5) 
+
+3.randn(size(n)) when n = sampling integer limits (ex n = -20:20)
+
+to random by the size of n
+
+**MATLAB dataset**
+
+- a built-in dataset in MATLAB's Statistics and Machine Learning Toolbox. 
+
+- see more on "help datastore"
+
+
 
